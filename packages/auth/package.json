@@ -1,0 +1,22 @@
+{
+  "name": "@brilhanti/auth",
+  "version": "0.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "devDependencies": {
+    "@brilhanti/eslint-config": "workspace:*",
+    "@brilhanti/prettier": "workspace:*",
+    "@brilhanti/typescript-config": "workspace:*"
+  },
+  "dependencies": {
+    "@casl/ability": "^6.7.1",
+    "zod": "^3.23.8"
+  },
+  "eslintConfig": {
+    "extends": [
+      "@brilhanti/eslint-config/library"
+    ]
+  },
+  "prettier": "@brilhanti/prettier"
+}

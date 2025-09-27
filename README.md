@@ -1,32 +1,31 @@
-# Turborepo react-native starter
+# MicroSaaS
 
-This is a community-maintained example. If you experience a problem, please submit a pull request with a fix. GitHub Issues will be closed.
+MicroSaaS é uma plataforma online desenvolvida para facilitar a gestão de negócios de microempreendedores. Com ferramentas intuitivas e automações, você pode controlar vendas, clientes, finanças e muito mais em um só lugar.
 
-## Using this example
+## Funcionalidades
 
-Run the following command:
+- **Gestão de Clientes:** Cadastro, histórico de compras e acompanhamento de relacionamento.
+- **Controle de Vendas:** Registro de vendas, emissão de recibos e relatórios automáticos.
+- **Financeiro:** Controle de contas a pagar/receber, fluxo de caixa e geração de gráficos.
+- **Emissão de Notas:** Geração de notas fiscais simplificada.
+- **Dashboard:** Visualização rápida dos principais indicadores do seu negócio.
+- **Suporte Multiplataforma:** Acesse pelo computador ou celular.
 
-```sh
-npx create-turbo@latest -e with-react-native-web
-```
+## Como começar
 
-## What's inside?
+1. Crie sua conta em [microsaas.com](https://microsaas.com).
+2. Configure seu perfil e cadastre seu negócio.
+3. Adicione seus clientes e produtos.
+4. Comece a registrar vendas e acompanhar seus resultados!
 
-This Turborepo includes the following packages/apps:
+## Documentação
 
-### Apps and Packages
+Acesse a [documentação completa](https://microsaas.com/docs) para tutoriais e exemplos de uso.
 
-- `native`: a [react-native](https://reactnative.dev/) app built with [expo](https://docs.expo.dev/)
-- `web`: a [Next.js](https://nextjs.org/) app built with [react-native-web](https://necolas.github.io/react-native-web/)
-- `@repo/ui`: a stub [react-native](https://reactnative.dev/) component library shared by both `web` and `native` applications
-- `@repo/typescript-config`: `tsconfig.json`s used throughout the monorepo
+## Suporte
 
-Each package/app is 100% [TypeScript](https://www.typescriptlang.org/).
+Dúvidas ou sugestões? Entre em contato pelo e-mail: suporte@microsaas.com
 
-### Utilities
+---
 
-This Turborepo has some additional tools already setup for you:
-
-- [Expo](https://docs.expo.dev/) for native development
-- [TypeScript](https://www.typescriptlang.org/) for static type checking
-- [Prettier](https://prettier.io) for code formatting
+**MicroSaaS** — Simplifique sua gestão, foque no crescimento!

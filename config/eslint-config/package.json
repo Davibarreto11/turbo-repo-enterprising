@@ -1,0 +1,21 @@
+{
+  "name": "@brilhanti/eslint-config",
+  "version": "0.0.0",
+  "private": true,
+  "files": [
+    "library.js",
+    "next.js",
+    "node.js"
+  ],
+  "devDependencies": {
+    "@rocketseat/eslint-config": "^2.2.2",
+    "@brilhanti/prettier": "workspace:*",
+    "eslint-plugin-simple-import-sort": "^12.0.0"
+  },
+  "prettier": "@brilhanti/prettier",
+  "eslintConfig": {
+    "extends": [
+      "./library.js"
+    ]
+  }
+}
